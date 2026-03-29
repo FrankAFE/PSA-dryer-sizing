@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Dryer Sizing",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Run Dryer Sizing (Python)",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Run Heatless+Heated Compare App",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-compare-app",
+      "program": "${workspaceFolder}/../../Dryer_sizing_new/Dryer_sizing_new/bin/Debug/net8.0-windows/Dryer_sizing_new.exe",
+      "cwd": "${workspaceFolder}/../../Dryer_sizing_new/Dryer_sizing_new/bin/Debug/net8.0-windows"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+A1	Dew point dependent control Multitronic with dew point sensor ZHM 100
+A2	for the Zander heat regenerated adsorption dryer
+A5	The use of the dew point depended control to the Zander adsorption dryer will extend the adsorp-
+A6	tion time with unchanged regeneration time; in particular by partial load operation of the dryer.
+A8	Advantage :
+B8	The utilization of the dew point controlled dryer will be much more economic 
+B9	than the ordinary time controlled dryer operation. 
+A11	For example the calculation according to the operation parameters of the offer:
+A13	cycle operation
+D13	time dependent 
+F13	dew point dependent 
+A25	operation hours per year*
+D25	8000
+G25	op.h/a
+A27	investment for ZHM100
+D27	0
+G27	€
+A29	current costs*
+D29	0.07
+G29	€ / kWh
+A31	summary of power consumption
+A33	energy costs per year
+G33	€ / a
+A35	save of energy costs per year
+G35	€ / a
+A37	time of amortization
+G37	years
+A39	* for individual filling-in

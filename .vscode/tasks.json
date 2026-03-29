@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-compare-app",
+      "type": "process",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/../../Dryer_sizing_new/Dryer_sizing_new/Dryer_sizing_new.csproj"],
+      "group": "build",
+      "presentation": { "reveal": "silent" }
+    }
+  ]
+}

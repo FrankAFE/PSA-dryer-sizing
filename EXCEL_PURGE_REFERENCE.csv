@@ -1,0 +1,42 @@
+Section,Cell,Sheet,Formula
+Angebot K-MT & KEN,D23,fixed purge (m3/h),=start!C52. start!C52=(C49-C50)*C54/(C55+C56)=input!F60. input!F60=IF(F58*F59/100<0.4,0.4,F58*F59/100) with F58=N28 F59=L108/K30
+Angebot K-MT & KEN,F23,variable purge (m3/h),=IF(start!G22=2,D23/F33*D33,"")
+Angebot K-MT & KEN,D32,full cycle (min),=start!F53. start!F53='datasheet kalt'!D9. datasheet kalt D9='input kalt'!F12*2. For heatless full=2*half.
+Angebot K-MT & KEN,F32,full cycle variable (min),=IF(start!G22=2,start!G53,""). start!G53=IF(G24=0,K53,N53). K53=K54*2.
+Angebot K-MT & KEN,D33,half cycle / 1 adsorption (min),=start!F54. start!F54='datasheet kalt'!D10. datasheet kalt D10='input kalt'!F12. For heatless = 5 (fixed ref).
+Angebot K-MT & KEN,F33,variable half cycle (min),=IF(start!G22=2,start!G54,""). start!G54=IF(G24=0,K54,L54). F33/F63=0.82 approx.
+Note,Heatless: purgeVar = purgeFixed * 5 / F33. F33 = F63 * 0.82. Cycle times: D32/D33 = full/half (offer); C# equivalent full=2*D16 half=D16 variable full=2*F63 half=F63.
+Note,When G22<>2 (e.g. heatless) offer F32/F33 are blank. run_heatless_excel_compare.py reads start!G53 and start!G54 as fallback for Excel_F32_fullVar and Excel_F33_halfVar so comparison matches C#.
+Angebot,D21,,=IF(AND(input!G26=3,input!G22=0),D20-input!F60,D20-input!F60)
+Angebot,D29,,=+input!D16
+Angebot,D30,,=D29-D31
+Angebot,D31,,=+input!D64
+Angebot,F20,,=input!F8 (design: use D8)
+Angebot,F21,,=input!F9 = F8-F60 (design: use D8-F60)
+Angebot,F29,,=input!F63
+Angebot,F30,,=input!F64
+input,D8,,=+start!F13 (flow)
+input,D16,,=J18 = VLOOKUP(D12,I11:J17,2)
+input,D64,,=IF(INT(D16/5)<1,1,INT(D16/5))
+input,F60,,=IF(F58*F59/100<0.4,0.4,F58*F59/100)
+input,F63,,=IF(D63>32,32,D63)
+input,F64,,=(D16-D64)*F65/F60
+input,G22,,=+start!F23 (controller type, always 3)
+input,G26,,=start!F23 (always 3)
+input,N28,,=(D8/R28*8/D11/K30)-0.001
+input,F59,,=L108/K30
+input,K38,,=SQRT(40*0.46)
+input,K39,,=SQRT(D15*0.46)
+input,K40,,=(K38/K39)^(K39/K38)
+input,K41,,=IF(K40>1,1,K40)/K42
+input,K42,,=IF(SQRT(D15/55)<1,1,SQRT(D15/55))
+input,Q28,,=VLOOKUP(N28/K41,O2:R27,J43+1)
+input,J43,,=IF(C43>3,3,C43)
+input,F62,,=VLOOKUP(Q28,N3:O27,2)/I7
+input,F65,,=IF(F62*L108/100<0.4,0.4,F62*L108/100)
+input,L108,,=VLOOKUP(D15,K95:L107,2)/I7
+input,K30,,=IF(D12>35,L30,L30)
+Values,R28,1,K30,0.88,L30,0.88,I7,1
+Note,Trockenmittelmenge erf.,required desiccant,uses fixed cycle D16 (5 min) for operating volume,not dew-point-extended
+Heatless models,2,4,7,10,15,20,30,45,53,67,106,150,181,236,292,389,472,569,667,778,889,1028,1167
+Model naming,C-HDD-N: 2 to 46 (2,4,7,10,15,20,30,45),HDD: 39 53 and bigger

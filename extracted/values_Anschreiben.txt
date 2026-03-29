@@ -1,0 +1,50 @@
+A1	Fa. 
+A2	z.Hdn. Herrn 
+A3	Postfach 
+H4	Herr
+I4	Tel.: 
+A5	D-
+H5	Balmert
+I5	06431 / 75798
+F6	Ihr Vertriebsingenieur:
+H6	Beyer
+I6	034384 / 72581
+H7	Chudaska
+I7	02052 / 961856
+H8	Gabriel
+I8	040 / 57128351
+H9	Gall
+I9	07254 / 777545
+F10	Essen, den 
+H10	Günster
+I10	06073 / 725796
+E11	 
+H11	Hafke
+I11	0251 / 7475186
+H12	Jung
+I12	06431 / 971140
+A13	Betr.: 
+B13	Ihre Anfrage über Adsorptionstrockner
+H13	Kleinfeld
+I13	07720 / 955826
+B14	Unser Angebot Nr. 
+H14	Schöfer
+I14	09122 / 932479
+H15	Sievers
+I15	0202 / 2790200
+H16	Vollmann
+I16	05509 / 920825
+A17	Sehr geehrter Herr 
+H17	Woderer
+I17	0841 / 992 150
+H18	und das Gespräch mit unserem Herrn
+A19	mit Bezug auf die ......................... Anfrage vom 
+G19	 
+A21	bieten wir den angefragten Adsorptionstrockner auf
+A22	der Basis unseres Herstellerstandards wie folgt an:
+H22	 
+A24	1 Stück
+B24	ZANDER-Adsorptionstrockner
+G24	 
+B25	Regenaration mittels erhitzer Umgebungsluft
+B26	Prinzip Vakuumregeneration

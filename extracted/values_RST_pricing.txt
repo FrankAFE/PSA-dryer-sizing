@@ -1,0 +1,50 @@
+A1	RST Preisliste  2005
+A3	Bennennung
+B3	Zeichnugsnummer
+C3	Preis
+D3	Preis
+E3	Gewicht
+F3	Faktor
+G3	Preis
+H3	Preis
+I3	Preis
+J3	Preis
+K3	Werkstoff
+L3	Druck
+M3	Temperatur
+C4	2003
+D4	2004
+F4	Gewicht
+G4	Gewicht
+H4	Stück
+I4	Zubehör
+J4	Summe
+A6	Behälter WVM   40
+B6	WVM-2246.1"A"
+C6	867.15
+E6	75
+F6	0.5
+K6	P265GH
+L6	10 bar
+M6	200°C
+A7	Behälter WVM   50
+B7	WVM-2246.1"A"
+C7	868.5
+E7	82
+K7	P265GH
+L7	10 bar
+M7	200°C
+A8	Behälter WVM   65
+B8	WVM-2246.1"A"
+C8	945.1
+E8	95
+K8	P265GH
+L8	10 bar
+M8	200°C
+A9	Behälter WVM   85
+B9	WVM-2246.1"A"
+C9	1034.9
+E9	132
+K9	P265GH
+L9	10 bar
+M9	200°C

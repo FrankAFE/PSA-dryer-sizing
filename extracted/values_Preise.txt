@@ -1,0 +1,50 @@
+A2	Listenpreise Zander 2007
+A3	VEHDD 
+C3	unit price in
+D3	unit price in
+E3	control
+F3	control
+G3	Touch
+H3	Insulation
+I3	EMS System with PDP System
+K3	alarm
+L3	steam
+M3	Vessel design
+Q3	loop
+R3	Filter
+C4	PN 10
+D4	PN 16
+E4	L1 (Zander)
+F4	Siemens S7
+G4	Protection
+I4	ZHM 100
+J4	ZH 2000
+K4	ZFC01
+L4	regeneration
+M4	ASME VIII Div 1
+N4	UDT
+O4	China Stamp
+P4	marine p.
+Q4	system
+R4	Rabatt
+A5	40
+C5	22121
+D5	22558
+E5	incl.
+G5	2217.6
+I5	2092
+J5	3098
+L5	on request
+M5	0
+N5	0
+O5	0
+P5	659
+A6	50
+C6	23071
+D6	23546
+E6	incl.
+G6	2217.6
+L6	on request
+M6	0
+N6	0
+O6	0

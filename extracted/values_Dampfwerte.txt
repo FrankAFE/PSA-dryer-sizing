@@ -1,0 +1,50 @@
+C3	steam pressure =
+C4	steam condensation temp. =
+C5	spec.condensation heat Dhv =
+C6	conversion faktor electric to steam =
+C9	steam condensation temp. =
+C10	steam pressure =
+C28	dew point PDP
+D28	steam pressure pvs
+E28	spec. evaporation heat Dhv
+C29	C°
+D29	mbar (table values)
+E29	kJ/kg
+C31	-100
+D31	1.403e-05
+C32	-99
+D32	1.719e-05
+C33	-98
+D33	2.101e-05
+C34	-97
+D34	2.561e-05
+C35	-96
+D35	3.117e-05
+C36	-95
+D36	3.784e-05
+C37	-94
+D37	4.584e-05
+C38	-93
+D38	5.542e-05
+C39	-92
+D39	6.685e-05
+C40	-91
+D40	8.049e-05
+C41	-90
+D41	9.672e-05
+C42	-89
+D42	0.000116
+C43	-88
+D43	0.0001388
+C44	-87
+D44	0.0001658
+C45	-86
+D45	0.0001977
+C46	-85
+D46	0.0002353
+C47	-84
+D47	0.0002796
+C48	-83
+D48	0.0003316
+C49	-82
+D49	0.0003925

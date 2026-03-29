@@ -1,0 +1,50 @@
+A1	Druckverluste Trockner 
+E1	vorläufige Information
+H1	ohne Filter
+J1	 
+K1	Bogen
+L1	Muffenschieber
+H2	mit Filter
+J2	40
+K2	0.4
+L2	2
+A3	Ausführung   :               4/2-Hahn   = 1 ;  Klappe    = 2
+E3	h =
+F3	0.95
+G3	1
+J3	50
+K3	0.6
+L3	3
+A4	Ausführung   :               ohne Filter = 0 ;  mit Filter = 1 ;  mit Bypass = 2
+G4	0
+H4	 
+J4	80
+K4	1
+L4	4.5
+A5	Standard      :
+C5	ohne Filter
+D5	mit Filter
+J5	100
+K5	1.5
+L5	6
+H6	 
+J6	150
+K6	2.5
+L6	10
+A7	KZ
+B7	Bauteil
+C7	DN
+D7	Länge
+E7	deltap
+G7	Bemerkung
+J7	200
+K7	3
+L7	15
+J8	250
+K8	3.5
+L8	20
+A9	1
+B9	Hauptventil Ein
+J9	300
+K9	4
+L9	25

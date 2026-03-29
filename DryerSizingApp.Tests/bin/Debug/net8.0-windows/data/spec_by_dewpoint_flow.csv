@@ -1,0 +1,3 @@
+dewpoint_c,flow_min,flow_max,regen_h,heating_kwh,blower_kwh,blower_flow_m3h,outlet_temp_c,total_cycle_var,drying_var,regen_var,heating_var,blower_var,model,volume_flow_fixed,volume_flow_var,min_pressure_fixed,min_pressure_var,op_temp_max,desiccant_kg,pressure_drop_bar
+-40,0,500,3.9,6.3,2.1,275,40,21.2,10.6,3.9,3.5,1.2,VEHDD 333,1000,1000,8,8,30,219,0.08
+-40,501,2500,3.7,10.1,2.2,500,40,32.1,16.0,3.7,3.8,0.8,VEHDD 583,1800,1000,9,8,30,373,0.13

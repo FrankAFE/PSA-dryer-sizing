@@ -1,0 +1,5 @@
+flow,p_bar,tin_C,dew_C,Model_Excel,Model_C#,match (Y/N),DesiccantPerVessel_kg_Excel,DesiccantPerVessel_kg_C#,difference in %,RequiredDesiccant_kg_Excel,RequiredDesiccant_kg_C#,Difference in %,LoadingFactor_%_Excel,LoadingFactor_%_C#,Diff in %,required contact excel,required contact C#,Diff in %,Actual ContactTime_s_Excel,Actual ContactTime_s_C#,Diff in %,WaterLoad_kg_per_cycle_Excel,WaterLoad_kg_per_Cycle_C#,diff in %,HeatingTime_h_Excel,HeatingTime_h_C#,Diff in %,VacuumPumpRunTime_h_Excel,VacuumPumpRunTime_h_C#,Diff in %,RegenPeriod_h_Excel,RegenPeriod_h_C#,Diff in %,AvgHeater_timeBased_Excel,AvgHeater_timeBased_C#,Diff in %,AvgVacuum_timeBased_Excel,AvgVacuum_timeBased_C#,Diff in %,AvgHeater_dewBased_Excel,AvgHeater_dewBased_C#,Diff in %,AvgVacuum_dewBased_Excel,AvgVacuum_dewBased_C#,Diff in %
+800,8,35,-40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+800.1,8,35,-40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+3000,8,35,-40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+6500,8,35,-40,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

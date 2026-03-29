@@ -1,0 +1,112 @@
+A1	=start!C15&"_"&'Kunden-Daten'!B3&"_"&Angebot!E11
+A2	="Kd.-Nr.: "&'Kunden-Daten'!C3
+A9	=+start!B15&" "&start!C15
+F9	=NOW()
+E11	=Preise!B230
+D21	=+input!D8
+F21	=IF(input!G19=0,"",input!F8)
+G21	=+input!G8
+D22	=+input!D9
+F22	=IF(input!G19=0,"",input!F9)
+D23	=+input!D11
+F23	=IF(input!G19=0,"",input!F11)
+D24	=+input!D12
+F24	=IF(input!G19=0,"",input!F12)
+D25	=+input!D10
+E25	=IF(D25<5.1,"*)"," ")
+F25	=IF(input!G19=0,"",input!F10)
+G25	=E25&"    bar(a)"
+D26	=+input!D14
+E26	=IF($D$26>50,"*)"," ")
+F26	=IF(input!G19=0,"",D26)
+G26	=E26&"        °C"
+D27	=+input!F30
+F27	=IF(input!G19=0,"",input!F11+input!M24)
+D28	=+input!D15*2
+F28	=IF(input!G19=0,"",input!F99*2)
+D29	=+input!D15
+F29	=IF(input!G19=0,"",input!F99)
+D30	=+input!F82
+F30	=IF(input!G19=0,"",D30)
+A31	=IF(start!G67=1,input!A87,input!A95)
+D31	=IF(start!G67=1,input!F87,input!H95)
+E31	=IF(start!G67=2,"*)"," ")
+F31	=IF(start!G67=1,input!F101,input!H104)
+G31	=E31&"    "&IF(start!G67=1,input!G87,input!G93)
+D32	=+input!F88
+F32	=IF(input!G19=0,"",input!F102)
+D33	=+input!F78
+C34	=+C33
+D34	=+input!F59
+F37	=F36
+D41	=start!G2
+D42	=TRUNC(D41*1.35)
+G42	=+G41
+D44	=+input!F49
+C45	=C44
+D45	=+'delta p'!E19
+D48	=(input!W83+(2*input!B45))
+D49	=+(input!X83+input!B47)
+D50	=(input!Y83+input!B45)
+D51	=(input!Z83+(input!L50*2))
+D52	=+input!F55
+D53	=+input!Z51+5
+D55	=+input!B60
+D56	=+input!B73
+A57	=IF(start!G67=2,'Angebotstexte D'!A11,"")
+A58	=IF(start!G67=2,'Angebotstexte D'!A12,"")
+A59	=IF(D26>50,'Angebotstexte D'!A8," ")
+A60	=IF($D$25<5.1,'Angebotstexte D'!A4," ")
+E61	=Preise!B230
+A70	=IF(start!G67=1,'Angebotstexte D'!A24,'Angebotstexte D'!A25)
+A73	=+'Angebotstexte D'!A19&+input!B77&" "&input!G77
+A75	="   Nennströme : Erhitzer : "&IF(start!G67=2,0,input!F79)&" A,  Vakuum Pumpe : "&input!H82&" A"&", Gesamt = "&IF(start!G67=2,input!H82,input!H85)&" A"
+A102	=Preise!A253&Preise!B252
+A109	=+'Angebotstexte D'!A20&"  "&Preise!B230
+C111	=Preise!B230
+F111	=Preise!C213
+G111	=IF(start!C4<1.9,Preise!$B$232,Preise!$B$233)
+H111	=Preise!C231
+I111	=IF(Preise!$A$204<1.9,Preise!$C$232,"")
+J111	=F111*(100-H111)/100
+F117	=Preise!AH139
+G117	=IF(start!C13<1.9,Preise!$B$232,Preise!$B$233)
+J117	=F117*(100-H117)/100
+D119	=+input!S188
+F119	=Preise!S213
+G119	=Preise!S231
+H119	=Preise!R231
+I119	=Preise!S233
+J119	=F119*(100-H119)/100
+D127	=+input!U188
+F127	=Preise!T213
+G127	=Preise!S231
+H127	=Preise!R231
+I127	=Preise!S233
+J127	=F127*(100-H127)/100
+F136	=Preise!I212
+G136	=IF(start!C4<1.9,Preise!$B$232,Preise!$B$233)
+H136	=Preise!I231
+I136	=IF(Preise!$A$204<1.9,Preise!$C$232,"")
+J136	=F136*(100-H136)/100
+A137	=+'Angebotstexte D'!A23
+E143	=+E116
+F143	=Preise!H212
+G143	=IF(start!C4<1.5,"€ abzgl.","€ netto")
+H143	=IF(start!D4<1.5,20,"")
+I143	=IF(start!E4<1.5,"%","")
+J143	=F143*(100-H143)/100
+F149	=(318-173+51)*2
+H149	='Kunden-Daten'!U3
+I149	=IF(Preise!$A$204<1.9,Preise!$C$232,"")
+J149	=F149*(100-H149)/100
+D155	=input!AK164
+F155	=input!AL164
+H155	='Kunden-Daten'!AV3
+I155	=IF(Preise!$A$204<1.9,Preise!$C$232,"")
+J155	=F155*(100-H155)/100
+J157	=SUM(J111:J155)
+A194	=start!M15&start!K15
+D194	=start!M16&start!K16
+A195	=start!L15
+D195	=start!L16

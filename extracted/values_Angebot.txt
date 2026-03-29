@@ -1,0 +1,50 @@
+D6	ZANDER Aufbereitungstechnik GmbH
+D7	Im Teelbruch 118    D-45219 Essen (Kettwig)    Germany    Tel.:+49-(0)2054-934-0    Fax:+49-(0)2054-934-164
+B9	 
+H10	 
+A11	1 Stck ZANDER-Adsorptionstrockner
+A13	Betrieb
+C13	: vollautomatisch kontinuierlicher Dauerbetrieb
+A14	Prinzip
+C14	: Vakuumregeneration, patentiert
+A15	Regeneration
+C15	: mit erhitzter Umgebungsluft 
+A16	Zyklussteuerung
+C16	: durch Prozessor - Steuerung
+A17	 
+B17	 
+C17	 
+D17	  
+A18	Medium
+D18	Luft, frei von aggressiven Bestandteilen
+M18	 
+A19	Zyklus-Steuerung
+D19	zeitabhängig
+F19	   taupunktabhängig
+F20	   ( nur mit ZHM 100 )
+A21	Volumenstrom Eintritt
+C21	:
+A22	bez.auf 1 bar und
+C22	:
+G22	°C
+A23	Eintrittstemperatur
+B23	max.
+C23	:
+G23	°C
+A24	relative Feuchte
+C24	:
+G24	%
+A25	Betriebsdruck 
+B25	min.
+C25	:
+A26	Drucktaupunkt
+C26	:
+A27	Austrittstemperatur
+B27	 
+C27	:
+G27	°C
+H27	 
+A28	Gesamtzyklus
+C28	:
+G28	h
+A29	Adsorptionszyklus

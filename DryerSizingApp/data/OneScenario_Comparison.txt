@@ -1,0 +1,15 @@
+=== 280 m³/h, 11.0 bar, 25 °C, -40 °C dew point ===
+
+| Parameter | Excel | C# |
+|-----------|-------|-----|
+| Model | N/A | HDD-67 |
+| Required desiccant (kg) | N/A | 11.06 |
+| Actual desiccant (kg) | N/A | 34.06 |
+| Required contact time (s) | N/A | 4.29 |
+| Actual contact time (s) | N/A | 6.07 |
+| Required velocity (m/s, max) | 0.30 | 0.30 |
+| Actual velocity (m/s) | N/A | 0.222 |
+| Fixed purge (m³/h) | N/A | 27.8 |
+| Variable purge (m³/h) | N/A | 11.0 |
+| Fixed cycle time (min, D16) | N/A | 5.0 |
+| Variable cycle time (min, F63) | N/A | 27.1 |

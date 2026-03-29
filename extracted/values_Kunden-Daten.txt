@@ -1,0 +1,50 @@
+B1	Kunde
+C1	Kd Nr
+D1	Name
+E1	Strasse
+F1	Ort
+G1	Tel
+H1	Fax
+I1	Hersteller
+J1	Sprache
+K1	Farbe
+L1	Volt
+M1	Währung
+N1	BSP (0)
+O1	ab Werk (0)
+P1	excl. Verp (0)
+Q1	Rabatt
+R1	Rabatt
+S1	Rabatt
+T1	Rabatt
+U1	Rabatt
+V1	Rabatt
+W1	Rabatt
+X1	Rabatt
+Y1	Rabatt
+Z1	Rabatt
+AA1	Rabatt
+AB1	Rabatt
+AC1	Rabatt
+AD1	Rabatt
+AE1	Rabatt
+AF1	Rabatt
+AG1	Rabatt
+AH1	Rabatt
+AI1	Rabatt
+AJ1	Rabatt
+AK1	Rabatt
+AL1	Rabatt
+AM1	Rabatt
+AN1	Rabatt
+AO1	Rabatt
+AP1	Rabatt
+AQ1	Rabatt
+AR1	Rabatt
+AS1	Rabatt
+AT1	Rabatt
+AU1	Rabatt
+AV1	Rabatt
+AW1	Rabatt
+AX1	VI
+AY1	e-mail

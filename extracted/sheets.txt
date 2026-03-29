@@ -1,0 +1,21 @@
+Deckblatt
+start
+input
+Anschreiben
+Angebot
+Offer
+delta p
+Spezi GB
+Spezi-1
+Spezi-2 
+ZHM 100
+ZHM 100 EN
+Preise
+Angebotstexte D
+Angebotstexte E
+Kunden-Daten
+Loop cooler
+Daten für -DE Version
+Dampfwerte
+cost calculation 2004-2005
+RST pricing

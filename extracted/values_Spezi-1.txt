@@ -1,0 +1,50 @@
+B1	WVM Spezifikation Blatt 1 von 2
+E1	:
+I1	Auftrag Nr.: 
+C2	 
+D2	 
+E2	 
+F2	 
+G2	 
+H2	 
+I2	 
+J2	 
+C3	Art. - Nr.  :
+E3	:
+F3	 
+I3	Projekt Nr.: 
+C4	Bau - Nr.  :
+E4	:
+F4	07- 
+C5	Proj.- Mo.  :  ja = 1 ; Variante = 3
+E5	:
+F5	3
+C6	Angebots - Nr.  :
+E6	:
+C7	 
+D7	 
+E7	 
+F7	 
+G7	 
+H7	 
+I7	 
+J7	 
+C8	Kunde
+D8	 
+E8	:
+H8	Kd.Nr.:
+C9	Ort
+E9	:
+C10	Kontakt
+E10	:
+C11	Bestell-Nummer
+E11	:
+F11	
+C12	AE - Datum
+E12	:
+C13	TA - Datum
+E13	:
+C14	Stichtag
+E14	:
+C15	Liefertermin
+E15	:

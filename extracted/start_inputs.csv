@@ -1,0 +1,229 @@
+﻿Coordinate,RowHidden,Value,Label,Unit,Include,Notes
+J1,,1,,,0,
+K1,,Aouragh Abdelmalik,,,0,
+L1,,technical support,,,0,
+M1,,i.A.,,,0,
+N1,,10,,,0,
+B2,,Sizing,,,0,
+I2,,,,,0,
+J2,,2,,,0,
+K2,,Christian Ruff,,,0,
+L2,,internal sales manager,,,0,
+M2,,i.V.,,,0,
+N2,,15,,,0,
+J3,,3,,,0,
+K3,,Dirk Thiele,,,0,
+L3,,project manager,,,0,
+M3,,i.A.,,,0,
+N3,,13,,,0,
+F4,,as per data,,,1,text
+J4,,4,,,0,
+K4,,Frank Hessbrüggen,,,0,
+L4,,project engineer,,,0,
+M4,,i.A..,,,0,
+N4,,14,,,0,
+F5,,desiccant,,,1,text
+J5,,5,,,0,
+K5,,Frank Ortjohann,,,0,
+L5,,head of buisness development,,,0,
+M5,,i.V.,,,0,
+N5,,15,,,0,
+F6,,velocity,,,1,text
+J6,,6,,,0,
+K6,,Guido Klein,,,0,
+L6,,technical support,,,0,
+M6,,i.A.,,,0,
+N6,,12,,,0,
+F7,,contact time,,,1,text
+F8,,Dp dryer,,,1,text
+J10,HIDDEN,7,,,0,
+K10,HIDDEN,Marion Peters,,,0,
+L10,HIDDEN,technical support,,,0,
+M10,HIDDEN,i.A.,,,0,
+N10,HIDDEN,16,,,0,
+B11,HIDDEN,Kunde ( auch bei OEM-Eingabe wählen !),,,0,
+J11,HIDDEN,8,,,0,
+K11,HIDDEN,Michael Bannwitz,,,0,
+L11,HIDDEN,technical support,,,0,
+M11,HIDDEN,i.A.,,,0,
+N11,HIDDEN,17,,,0,
+B12,HIDDEN,Angebot erstellt von,,,0,
+J12,HIDDEN,9,,,0,
+K12,HIDDEN,Stanislaw Gecht,,,0,
+L12,HIDDEN,technical support,,,0,
+M12,HIDDEN,i.A.,,,0,
+N12,HIDDEN,18,,,0,
+B13,HIDDEN,2. te Unterschrift,,,0,
+J13,HIDDEN,10,,,0,
+K13,HIDDEN,Tassilo Tappe,,,0,
+L13,HIDDEN,project manager,,,0,
+M13,HIDDEN,i.A.,,,0,
+N13,HIDDEN,14,,,0,
+B14,HIDDEN,,,,0,
+C14,HIDDEN,,,,0,
+D14,HIDDEN,,,,0,
+H14,HIDDEN,,,,0,
+I14,HIDDEN,,,,0,
+J14,HIDDEN,11,,,0,
+K14,HIDDEN,Werner Burghard,,,0,
+L14,HIDDEN,technical support,,,0,
+M14,HIDDEN,i.A.,,,0,
+N14,HIDDEN,20,,,0,
+B15,HIDDEN,Angebots Nr.,,,0,
+F15,HIDDEN,Trockner ok=1 ; kl=2 ; gr=3 ;,,,1,text
+H15,HIDDEN,1,,,1,input field
+I15,HIDDEN,,,,0,
+J15,HIDDEN,1,,,0,
+B16,HIDDEN,Datum Angebot,,,0,
+J16,HIDDEN,9,,,0,
+B17,,,,,0,
+C17,,,,,0,
+F17,,,,,0,
+B19,,data,,,0,
+H19,,,,,0,
+B21,,Inlet Flow,,,1,text
+C21,,Qe,,,1,text
+D21,,max,,,1,text
+G21,,1800,,,1,text
+H21,,,,,1,Formula
+B23,,ref. to 1 bar and,,,1,text
+C23,,,,,0,
+E23,,,,,0,
+G23,,20,,,1,input field
+H23,,°C,,,1,txt
+B25,,working pressure,,,1,txt
+C25,,pa,,,1,txt
+D25,,min,,,1,txt
+G25,,9,,,1,input field
+H25,,bar(a),,,1,txt
+B27,,Inlet temperature,,,1,txt
+C27,,Te,,,1,txt
+D27,,max,,,1,txt
+G27,,30,,,1,input field
+H27,,°C,,,1,txt
+G28,,44,,,0,
+B29,,Saturation,,,1,txt
+C29,,rF,,,1,txt
+G29,,100,,,1,input field
+H29,,%,,,1,txt
+B31,,moisture contend,,,1,txt
+C31,,f,,,1,txt
+G31,,,,,1,Formula
+H31,,g/m³,,,1,txt
+B33,,PDP,,,1,txt
+C33,,Dtp,,,1,txt
+G33,,40,,,1,input field
+H33,,#NAME?,,,1,txt
+B35,,Loading time,,,1,txt
+G35,,,,,1,Formula
+H35,,h,,,1,txt
+B36,,Regen Time,,,1,txt
+C36,,tr,,,1,txt
+G36,,,,,1,Formula
+H36,,h,,,1,txt
+B37,,installed KW,,,1,txt
+C37,,Pi,,,1,txt
+G37,,,,,1,Formula
+H37,,kW,,,1,txt
+B38,,average KW,,,1,txt
+C38,,Pm,,,1,txt
+D38,,,,,0,
+G38,,,,,1,Formula
+H38,,kWh/h,,,1,txt
+B39,,,,,0,
+B40,HIDDEN,bel.- abh.- Steuerung,,,1,txt
+E40,HIDDEN,ja = 1 ; nein = 0,,,1,txt
+G40,HIDDEN,1,,,1,input field
+H40,HIDDEN,,,,0,
+B42,HIDDEN,Kältetrockner vor  WVN,,,1,txt
+E42,HIDDEN,ja = 1 ; nein = 0,,,1,txt
+G42,HIDDEN,0,,,1,input field
+H42,HIDDEN,,,,,
+B44,HIDDEN,mit Drucktaupunkt,,,,
+G44,HIDDEN,5,,,,
+H45,HIDDEN,°C,,,,
+B46,HIDDEN,,,,,
+F46,HIDDEN,,,,,
+B47,HIDDEN,Auslegungsdaten,,,,
+D47,HIDDEN,Last min.,,,,
+E47,HIDDEN,,,,,
+G47,HIDDEN,Steuerung lastabhängig,,,,
+H47,HIDDEN,ZH2000,,,,
+B49,HIDDEN,Volumenstrom Eintritt,,,,
+C49,HIDDEN,Qa,,,,
+D49,HIDDEN,min,,,,
+B51,HIDDEN,Betriebsdruck absolut,,,,
+C51,HIDDEN,pa,,,,
+D51,HIDDEN,max,,,,
+B53,HIDDEN,Eintrittstemperatur,,,,
+C53,HIDDEN,Te,,,,
+D53,HIDDEN,min,,,,
+H53,HIDDEN,°C,,,,
+B55,HIDDEN,Sättigungsgrad,,,,
+C55,HIDDEN,rF,,,,
+H55,HIDDEN,%,,,,
+B57,HIDDEN,Eintrittsfeuchte,,,,
+C57,HIDDEN,f,,,,
+B58,HIDDEN,Drucktaupunkt,,,,
+C58,HIDDEN,Dtp,,,,
+H58,HIDDEN,#NAME?,,,,
+H59,HIDDEN,h,,,,
+B60,HIDDEN,mittl. Leistungsbedarf,,,,
+C60,HIDDEN,Pm,,,,
+H60,HIDDEN,kWh/h,,,,
+B62,HIDDEN,Umgebungstemperatur,,,,
+C62,HIDDEN,[min.   5°C],,,,
+D62,HIDDEN,25,,,,
+E62,HIDDEN,°C,,,,
+B64,HIDDEN,rel. Feuchte,,,,
+C64,HIDDEN,[max. 55%],,,,
+E64,HIDDEN,%,,,,
+H65,HIDDEN,,,,,
+B67,HIDDEN,Regeneration,,,,
+F67,HIDDEN,Elektrisch = 1 ; Dampf = 2,,,,
+G67,HIDDEN,1,,,,
+F69,HIDDEN,Dampfdruck =,,,,
+H69,HIDDEN,bar g,,,,
+B72,,Prices,,,,
+B73,,Dryer,,,,
+F73,,currency,,,,
+G73,,RM,,,,
+B75,,Insulation,,,,
+F75,,offer no.,,,,
+B77,,ESD drain,,,,
+B79,,G - Filter,,,,
+B81,,F - Filter,,,,
+B83,,"Rabatte ( nur dh fabr. ( no. 2 ), Stand 11.02.03",,,,
+F83,,Rabatte ( nur für ...,,,,
+B84,,Trockner ( 22 ),,,,
+C84,,5,,,,
+F84,,Trockner ( 22 ),,,,
+B86,,Trockner - Zubehör (24),,,,
+C86,,40,,,,
+F86,,Trockner - Zubehör (24),,,,
+B88,,WVM-Sonderzubehör,,,,
+C88,,20,,,,
+D88,,max.20,,,,
+F88,,WVM-Sonderzubehör,,,,
+H88,,max.20,,,,
+B90,,G - Filter,,,,
+C90,,78,,,,
+F90,,G - Filter,,,,
+B92,,F - Filter,,,,
+C92,,65,,,,
+F92,,F - Filter,,,,
+B96,,Vergleichsrechnung Erhitzerleistung,,,,
+B97,,Tum =,,,,
+B98,,Treg =,,,,
+B99,,VReg.gas =,,,,
+B100,,Bezugstemp. Tg =,,,,
+C100,,20,,,,
+B101,,Bezugsdruck Pg =,,,,
+C101,,1,,,,
+B102,,VN-Gas ein =,,,,
+B103,,Normdicht Gas =,,,,
+C103,,1.2928,,,,
+B104,,m gas ein =,,,,
+B105,,c p Gas  =,,,,
+C105,,1.006,,,,
+B106,,Wärmeleisung Qerf =,,,,

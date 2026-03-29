@@ -1,0 +1,19 @@
+SOURCE OF F76 / F77 / F78 (installed heater kW, motor kW, blower flow)
+
+C# does NOT read from Excel. It gets these values ONLY from this folder:
+  DryerSizingApp/data/S86_W105.csv
+
+CURRENT STATE (no workbook in repo):
+  S86_W105.csv was updated from Excel-implied F76/F77 in Excel_reference_scenarios.csv
+  (back-solved from AvgHeater/AvgBlower for the 10 reference scenarios). C# now matches
+  Excel installed kW (F76/F77) for 7 of those 10; the other 3 differ by model selection
+  or by scenario (same model, different implied values in Excel).
+
+TO USE THE EXACT WORKBOOK TABLE LATER:
+1. Open YOUR workbook in Excel → Ctrl+Alt+F9 (recalc) → Save → Close.
+2. Run:  python export_lookup_tables.py "C:\path\to\YOUR\workbook.xlsm"
+        (from the project root folder)
+3. Rebuild:  dotnet build DryerSizingApp\DryerSizingApp.csproj
+4. Rebuild Tests so data folder is refreshed:  dotnet build DryerSizingApp.Tests\DryerSizingApp.Tests.csproj
+
+Column mapping: CSV col0 = S (model), col1 = T (I76), col3 = V (F77), col4 = W (F78).

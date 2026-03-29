@@ -1,0 +1,9 @@
+# VEHDD Dryer Sizing - Standalone Windows App
+# Python 3.10+
+
+PyQt6>=6.6.0
+openpyxl>=3.1.0
+
+# Optional: for building single .exe
+# pyinstaller>=6.0.0
+

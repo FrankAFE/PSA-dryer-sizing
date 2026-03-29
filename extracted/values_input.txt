@@ -1,0 +1,50 @@
+A1	WVM Auslegung
+C1	:
+G1	05-2002
+J1	Drucktaupunkt zu niedrig. Eingabe korrigieren!
+K1	 
+L1	1
+M1	
+N1	fixed cycle
+P1	CE-Norm
+S1	     Typ
+T1	     d
+U1	     Sh
+V1	     Q
+W1	s
+X1	Strömungsgeschw.
+J2	Betriebsdruck zu niedrig. Eingabe korrigieren!
+K2	 
+L2	2
+M2	
+N2	variable cycle
+O2	 
+P2	TÜV
+Q2	36980
+R2	1
+S2	40
+T2	324
+W2	5
+X2	     p
+Y2	vluft
+Z2	01
+AA2	420
+AB2	1
+A3	Projekt/Kunde
+B3	 
+C3	:
+G3	 
+J3	Betriebsdruck zu hoch. Eingabe korrigieren!
+K3	 
+L3	3
+M3	
+N3	 
+P3	Behälterabnahme    mit   CE - Norm
+S3	50
+W3	5
+X3	1
+Y3	0.36
+Z3	02
+AA3	510
+AB3	1
+A4	Datum

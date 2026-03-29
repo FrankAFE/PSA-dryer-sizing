@@ -1,0 +1,50 @@
+A2	Optionen: Dampf oder Kombinierter Dampfwärmetauscher-Eelektroerhitzer
+G2	C.Ruff / T.Tappe
+H2	2005-11-24 00:00:00
+A4	Anlage  WVM
+B4	40
+C4	50
+D4	65
+E4	85
+F4	120
+G4	150
+H4	200
+I4	235
+J4	300
+K4	355
+L4	410
+M4	475
+N4	525
+O4	620
+P4	710
+Q4	800
+R4	920
+S4	1080
+T4	1230
+U4	1450
+W4	1
+A5	Nennweite Rohrleitungen  DN
+B5	40
+C5	40
+D5	50
+E5	50
+F5	80
+G5	80
+H5	80
+I5	100
+J5	100
+K5	100
+L5	150
+M5	150
+N5	150
+O5	150
+P5	150
+Q5	200
+R5	200
+S5	200
+T5	250
+U5	250
+A9	inst. Dampfleistung bei Dampf 5 bar(ü) (Treg=140°C)
+B9	8.7
+C9	8.7
+D9	14.7

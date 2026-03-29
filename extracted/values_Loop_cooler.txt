@@ -1,0 +1,69 @@
+A1	Auslegung der Luftkühler für WVM Anlagen
+C2	Primärseite / Mantelseite / Luft
+H2	Sekundärseite / Rohrseite / Wasser
+M2	Wärmeaustauscher
+P2	Lieferzeit
+Q2	Lieferzeit
+R2	Primärseite / Mantelseite / Luft
+W2	Sekundärseite / Rohrseite / Wasser
+Z2	Rohre
+AA2	Wechsel-Ventil
+AB2	Ansaugklappe
+AC2	Ansaugfilter
+AD2	Kühlw-Ventile
+AE2	Gesamt
+A3	Typ 
+./.
+C3	Volumenstrom
+m³/h
+D3	Eintrittstemp.
+°C
+E3	Austrittstemp.
+°C
+F3	Kühlleistung 
+kW
+H3	Massenstrom 
+kg/s
+I3	Volumenstrom 
+m³/h
+J3	Eintrittstemp. 
+°C
+K3	Austrittstemp. 
+°C
+M3	Typ 
+./.
+O3	€/Stück
+P3	KW nach 
+Erst-Bestellung
+Q3	KW für jede weitere Bestellung
+R3	Behälter-ø 
+mm
+S3	Eintrittsstutzen 
+DN / PN
+T3	Austrittsstutzen 
+DN / PN
+U3	Achsmittenabstand 
+mm
+V3	Druckverlust 
+mbar
+W3	Eintrittsstutzen 
+DN / PN
+X3	Austrittsstutzen 
+DN / PN
+Y3	gesamte Länge 
+mm
+Z3	€/Stück
+AA3	€/Stück
+AB3	€/Stück
+AC3	€/Stück
+AD3	€/Stück
+AE3	€/Stück
+A5	40
+C5	125
+D5	160
+E5	50
+J5	35
+K5	40
+M5	FKV-L 
+N5	152.14.16
+O5	1335

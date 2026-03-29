@@ -1,0 +1,50 @@
+A2	Verknüpfte Texte in "Angeobt"
+A4	*) Bei einem Betriebsdruck < 5 bar(a) ist bauseitig Steuerluft mit einem Druck von > 5 bar(a) zur Steuerung der Ventile zur Verfügung zu stellen.
+A6	*) zur Erreichnung eines Drucktaupunktes von - 
+D6	 °C ist unbedingt die als Zubehör angebotene Isolierung der Anlage erforderlich
+A10	*) erforderlicher Dampfdruck von min. 
+D10	bar (g), Dampf gesättig und kondensatfrei
+A12	Wärmetauscher-Auslegungdruck, ist dampfseitig 12 bar(g) bie 250°C, höhere Auslegungsbedingungen auf Anfrage
+A13	minimal erforderliche Dampftemp.    =
+D13	°C
+A14	minimal erforderlicher Dampfdruck    =
+D14	bar (g)
+A17	Std. Texte für Angebot 
+A19	   Vakuumpumpe mit direkt gekoppelten Elektromotor. Motorleistung inst. 
+A20	Preiszusammenstellung ZANDER-Adsorptionstrockner
+A21	zur Anzeige Drucktaupunkt
+A22	zur lastabhängigen Steuerung
+A29	Sammlung zusätzlicher Angebotstexte :
+A32	Eintrittstemperatur  (durch vorgesch. Kältetrockner )
+A33	relative Feuchte (durch vorgesch. Kältetrockner )
+A35	Lackverträgliche Ausführung "LV" : 
+D35	Mehrpreis :
+F35	350
+G35	€, netto
+A36	Trockner Öl-und Fettfrei gereinigt, 
+A37	Dichtungswerkstoffe FPM ( Viton ), Silikonfreie Ausführung
+A39	Regenerationsgaskühler
+A40	zur Rückkühlung des Regenerationsgases in der Kühlphase 
+E40	:
+F40	XXX
+G40	Euro
+H40	 
+A41	inklusive der Umschaltarmaturen zur Umlenkung der Strömungswege
+G41	abzügl. XX %
+A42	(Kühlermantel: St; Kühlrohre: Cu)
+A44	Kommunikationsschnittstelle: MODBUS RTU
+E44	:
+F44	285
+G44	€, netto
+A45	für Standard-Steuerung
+A46	über Schnittstelle RS485 (9600 baut)
+A48	Kommunikationsschnittstelle: Profibus DP
+E48	:
+F48	750
+G48	€, netto
+A49	für Standard-Steuerung
+A50	über Feldbus-Gateway
+A52	Programmierbare elektronische Steuerung 
+G52	€, netto
+H52	 
+A53	SIEMATIC S7-300

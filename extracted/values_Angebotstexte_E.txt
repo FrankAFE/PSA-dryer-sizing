@@ -1,0 +1,50 @@
+A2	Verknüpfte Texte in "offer"
+A6	*) At an operational pressure < 5 bar(a) an external supply of instrument air > 5 bar(a)  has to be connected to the pneumatic valve terminal of the dryer !
+A9	*) to realise a dewpoint -
+C9	°C is the offered thermal insulation absolutely necessary
+A12	For high ambient conditions ( as expected in Qatar ) it´s necessary to install a cooling loop system for 
+A13	the regeneration air to avoid dewpoint peaks during the switch over. See accessories "loop cooling system"
+A14	Or purge air of approx 2-3 % of the total flow will be needed.
+A16	*) required steam pressure is min. 
+D16	 bar (g). Steam to be saturated and free of condensate.
+A18	heat exchanger : design pressure is 12 bar(g) @ 250°C, higher design conditions on request
+A21	Std. text für Offer
+A23	  vacuum pump directly coupled to electric motor. Motor performance inst.
+A24	quotation ZANDER-Adsorptionstrockner
+A25	for indication of the dewpoint
+A26	dewpoint dependend control
+A35	Sammlung zusätzlicher Angebotstexte :
+A37	cubicle protection for strong atmosphere conditions
+F37	2350
+G37	€, net
+A38	consisting of SS-control panel IP65 and cover for vacuum pump
+A39	pressure reducer and pipe work from control air into the panel to reach
+A40	a permanent small overpressure to avoid humidity inside the panel
+A41	paint sealing of circuit board
+A43	Special vessel for corrosion allowance 3,2 mm
+G43	€, net
+A44	new calculated vessel, with single TÜV acceptance test
+A47	Special material (free of non ferrous metal)
+F47	BUNTMETALLFREI
+A48	Valves, pipe-works, control-pipe-works and
+A49	gauges in stainless steel
+A52	dry contact for "dryer running signal"
+F52	160
+G52	€, net
+A53	(common alarm signal included with standard unit)
+A56	weather protection for outside installation
+F56	2030
+G56	€, net
+A57	consisting of SS-control panel IP65 with rain cover
+A58	and rain cover for vacuum pump
+A59	this standard does not take acount of special ambient conditions
+A60	like: strong winds, snow load, high dust loads, corrosive atmosphere
+A63	frost protection trace heating 
+F63	2350
+G63	€, net
+A64	for prefilter, inlet piping and vessel bottom
+A65	consisting of trace heating with thermostat and junction box
+A66	thermal insulation made of "Armaflex" polymere foam: prefilter, inlet pipework, vessel bottom
+A67	! Because of material limitations the frost protection is limited to a minimum of -10°C ambient temp.!
+A70	thermal insulation
+A71	of vessel and pipework parts

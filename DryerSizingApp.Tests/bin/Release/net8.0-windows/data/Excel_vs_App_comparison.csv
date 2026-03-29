@@ -1,0 +1,9 @@
+Parameter;Excel (fixed);Excel (var);App (fixed);App (var);Unit
+pressure dew point;-70;-70;-70;-70;°C
+outlet temperature;39;39;45;45;°C
+total cycle;14.0;19.3;12.0;3.1;h
+drying period;7.0;9.7;6.0;1.5;h
+regeneration period;3.1;3.1;4.7;4.7;h
+power of heating on average;33.1;24.0;29.8;117.2;kWh/h
+power of blower on average;6.9;5.0;5.9;23.3;kWh/h
+volume flow rate of blower;2190;-;1040;-;m³/h

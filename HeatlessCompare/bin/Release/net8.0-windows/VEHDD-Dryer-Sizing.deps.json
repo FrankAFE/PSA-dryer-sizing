@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "VEHDD-Dryer-Sizing/1.0.0": {
+        "runtime": {
+          "VEHDD-Dryer-Sizing.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "VEHDD-Dryer-Sizing/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

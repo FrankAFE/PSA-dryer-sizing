@@ -1,0 +1,6 @@
+A10	=A9&Offer!D26&'Angebotstexte E'!C9
+A17	=A16&'Angebotstexte D'!C14&D16
+A27	=IF(input!G19=1,'Angebotstexte E'!A26,'Angebotstexte E'!A25)
+A28	=+"electrical flanged heater incl. protection thermostat. Heating performance inst. "&input!$F$76&" "&input!$G$76
+A29	=+"steam heat exchanger incl. steam valve.  Heating performance inst. "&input!H93&" "&input!G93&" at steam pressure of "&ROUND(Dampfwerte!D3,1)&" bar g"
+F98	=Preise!F212

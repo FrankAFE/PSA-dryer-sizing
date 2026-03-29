@@ -1,0 +1,224 @@
+# Sheet: start – INPUT cells only (constants, including in HIDDEN rows)
+# Coordinate	RowHidden	Value
+J1		1
+K1		Aouragh Abdelmalik
+L1		technical support
+M1		i.A. 
+N1		10
+B2		Sizing
+I2		 
+J2		2
+K2		Christian Ruff
+L2		internal sales manager
+M2		i.V. 
+N2		15
+J3		3
+K3		Dirk Thiele
+L3		project manager
+M3		i.A. 
+N3		13
+F4		as per data
+J4		4
+K4		Frank Hessbrüggen
+L4		project engineer
+M4		i.A.. 
+N4		14
+F5		desiccant 
+J5		5
+K5		Frank Ortjohann
+L5		head of buisness development
+M5		i.V. 
+N5		15
+F6		velocity
+J6		6
+K6		Guido Klein
+L6		technical support
+M6		i.A. 
+N6		12
+F7		contact time
+F8		Dp dryer
+J10	HIDDEN	7
+K10	HIDDEN	Marion Peters
+L10	HIDDEN	technical support
+M10	HIDDEN	i.A. 
+N10	HIDDEN	16
+B11	HIDDEN	Kunde ( auch bei OEM-Eingabe wählen !)
+J11	HIDDEN	8
+K11	HIDDEN	Michael Bannwitz
+L11	HIDDEN	technical support
+M11	HIDDEN	i.A. 
+N11	HIDDEN	17
+B12	HIDDEN	Angebot erstellt von
+J12	HIDDEN	9
+K12	HIDDEN	Stanislaw Gecht
+L12	HIDDEN	technical support
+M12	HIDDEN	i.A. 
+N12	HIDDEN	18
+B13	HIDDEN	2. te Unterschrift
+J13	HIDDEN	10
+K13	HIDDEN	Tassilo Tappe
+L13	HIDDEN	project manager
+M13	HIDDEN	i.A. 
+N13	HIDDEN	14
+B14	HIDDEN	 
+C14	HIDDEN	 
+D14	HIDDEN	 
+H14	HIDDEN	 
+I14	HIDDEN	 
+J14	HIDDEN	11
+K14	HIDDEN	Werner Burghard
+L14	HIDDEN	technical support
+M14	HIDDEN	i.A. 
+N14	HIDDEN	20
+B15	HIDDEN	Angebots Nr.
+F15	HIDDEN	Trockner ok=1 ; kl=2 ; gr=3 ;
+H15	HIDDEN	1
+I15	HIDDEN	 
+J15	HIDDEN	1
+B16	HIDDEN	Datum Angebot
+J16	HIDDEN	9
+B17		 
+C17		 
+F17		 
+B19		data
+H19		 
+B21		Inlet Flow
+C21		Qe
+D21		max
+G21		1800
+B23		ref. to 1 bar and
+C23		 
+E23		 
+G23		20
+H23		°C
+B25		working pressure
+C25		pa
+D25		min
+G25		9
+H25		bar(a)
+B27		Inlet temperature
+C27		Te
+D27		max
+G27		30
+H27		°C
+G28		44
+B29		Saturation
+C29		rF
+G29		100
+H29		%
+B31		moisture contend
+C31		f
+H31		g/m³
+B33		PDP
+C33		Dtp
+G33		40
+H33		-°C
+B35		Loading time
+H35		h
+B36		Regen Time
+C36		tr
+H36		h
+B37		installed KW
+C37		Pi
+H37		kW
+B38		average KW
+C38		Pm
+D38		 
+H38		kWh/h
+B39		 
+B40	HIDDEN	bel.- abh.- Steuerung
+E40	HIDDEN	ja = 1 ; nein = 0
+G40	HIDDEN	1
+H40	HIDDEN	 
+B42	HIDDEN	Kältetrockner vor  WVN
+E42	HIDDEN	ja = 1 ; nein = 0
+G42	HIDDEN	0
+H42	HIDDEN	 
+B44	HIDDEN	    mit Drucktaupunkt 
+G44	HIDDEN	5
+H45	HIDDEN	°C
+B46	HIDDEN	 
+F46	HIDDEN	 
+B47	HIDDEN	Auslegungsdaten
+D47	HIDDEN	Last min.
+E47	HIDDEN	 
+G47	HIDDEN	Steuerung lastabhängig
+H47	HIDDEN	ZH2000
+B49	HIDDEN	Volumenstrom Eintritt
+C49	HIDDEN	Qa
+D49	HIDDEN	min
+B51	HIDDEN	Betriebsdruck absolut
+C51	HIDDEN	pa
+D51	HIDDEN	max
+B53	HIDDEN	Eintrittstemperatur
+C53	HIDDEN	Te
+D53	HIDDEN	min
+H53	HIDDEN	°C
+B55	HIDDEN	Sättigungsgrad
+C55	HIDDEN	rF
+H55	HIDDEN	%
+B57	HIDDEN	Eintrittsfeuchte
+C57	HIDDEN	f
+B58	HIDDEN	Drucktaupunkt
+C58	HIDDEN	Dtp
+H58	HIDDEN	-°C
+H59	HIDDEN	h
+B60	HIDDEN	mittl. Leistungsbedarf
+C60	HIDDEN	Pm
+H60	HIDDEN	kWh/h
+B62	HIDDEN	Umgebungstemperatur
+C62	HIDDEN	[min.   5°C]
+D62	HIDDEN	25
+E62	HIDDEN	°C
+B64	HIDDEN	rel. Feuchte
+C64	HIDDEN	[max. 55%]
+E64	HIDDEN	%
+H65	HIDDEN	 
+B67	HIDDEN	Regeneration
+F67	HIDDEN	Elektrisch = 1 ; Dampf = 2
+G67	HIDDEN	1
+F69	HIDDEN	Dampfdruck = 
+H69	HIDDEN	bar g
+B72		Prices
+B73		Dryer
+F73		currency
+G73		RM
+B75		Insulation
+F75		offer no.
+B77		ESD drain
+B79		G - Filter
+B81		F - Filter
+B83		Rabatte ( nur dh fabr. ( no. 2 ), Stand 11.02.03
+F83		Rabatte ( nur für ...
+B84		Trockner ( 22 )
+C84		5
+F84		Trockner ( 22 )
+B86		Trockner - Zubehör (24)
+C86		40
+F86		Trockner - Zubehör (24)
+B88		WVM-Sonderzubehör
+C88		20
+D88		max.20
+F88		WVM-Sonderzubehör
+H88		max.20
+B90		G - Filter
+C90		78
+F90		G - Filter
+B92		F - Filter
+C92		65
+F92		F - Filter
+B96		Vergleichsrechnung Erhitzerleistung
+B97		Tum =
+B98		Treg =
+B99		VReg.gas =
+B100		Bezugstemp. Tg =
+C100		20
+B101		Bezugsdruck Pg =
+C101		1
+B102		VN-Gas ein =
+B103		Normdicht Gas =
+C103		1.2928
+B104		m gas ein =
+B105		c p Gas  =
+C105		1.006
+B106		Wärmeleisung Qerf =

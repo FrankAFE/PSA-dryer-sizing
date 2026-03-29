@@ -1,0 +1,29 @@
+A1	Beladungsabhängige Steuerung ZHM 100
+A2	zum ZANDER Adsorptionstrockner
+A5	Bei Einsatz der beladungsabhängigen Steuerung zum ZANDER Adsorptionstrockner
+A6	wird bei Teillast die Trocknungszeit verlängert bei unveränderter Regenerationszeit.
+A8	Vorteil :
+B8	Die Nutzung des Trockners wird wirtschaftlicher gegenüber dem Betrieb
+B9	eines Trockners mit zeitabhängiger Steuerung
+A11	Beispiel:
+B11	entsprechend den Angebotsdaten
+D13	starrer Zyklus
+F13	variabler Zyklus
+A25	Betriebsstunden
+D25	8000
+G25	Bh/a
+A27	Investition
+B27	 
+D27	0
+G27	€
+A29	Stromkosten
+D29	0.07
+G29	€ / kWh
+A31	Summe mittl. Leistung
+A33	Ernergiekosten
+G33	€ / a
+A35	Ersparnis Energiekosten
+G35	€ / a
+A37	Amortisationszeit
+G37	Jahre
+A39	siehe auch "filtern und trocknen" ISBN 3-00-000388-6

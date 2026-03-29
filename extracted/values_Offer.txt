@@ -1,0 +1,50 @@
+A1	Airfilter Engineering (M) SDN BHD (271956-U)
+A2	No.20, Jalan Anggerik Mokara 31/47, Section 31
+A3	Kota Kemuning, 40460 Shah Alam, Selangor, Malaysia
+A4	Tel. +60-3-5122 4975
+A5	Fax  +60-3-5121 2069
+A8	offer  no.: 
+B9	 
+H10	 
+A11	1 piece AFE-adsorption dryer
+A12	 
+A13	operation
+C13	: fully automatic permanent continuous operation
+A14	principle
+C14	: vacuum regeneration, patented
+A15	regeneration
+C15	: with heated ambient air
+A16	cycle control
+C16	: by processor control
+A18	medium
+B18	air
+F18	          free of aggressive components
+A19	control
+G19	(dew point control)
+F20	( only with ZHM 100 )
+A21	volume flow rate at inlet
+A22	referring to 1 bar and
+A23	operation temperature 
+B23	max.
+A24	relative humidity
+A25	operation pressure
+B25	min.
+A26	pressure dew point
+B26	 
+A27	outlet temperature 
+A28	total cycle
+A29	drying period
+A30	regeneration period
+A31	power of heating on average
+A32	power of blower  on average
+A33	volume flow rate of blower
+F33	 
+A34	regeneration end temperature
+F34	 
+D35	 
+E35	 
+F35	 
+G35	 
+A36	voltage
+A37	control voltage
+A38	protection class

@@ -1,0 +1,25 @@
+HEATLESS VALIDATION - FULL PATHS
+================================
+
+BASE FOLDER (everything is under this):
+c:\Users\marketing01\OneDrive - AIRFILTER ENGINEERING (M) SDN BHD\Cursor\Dryer Sizing
+
+--- RUN VALIDATION (double-click this file) ---
+c:\Users\marketing01\OneDrive - AIRFILTER ENGINEERING (M) SDN BHD\Cursor\Dryer Sizing\Run_Heatless_Validation.bat
+
+--- PYTHON SCRIPT ---
+c:\Users\marketing01\OneDrive - AIRFILTER ENGINEERING (M) SDN BHD\Cursor\Dryer Sizing\run_heatless_excel_compare.py
+
+--- C# COMPARER ---
+c:\Users\marketing01\OneDrive - AIRFILTER ENGINEERING (M) SDN BHD\Cursor\Dryer Sizing\HeatlessCompare\Program.cs
+
+--- OUTPUT CSVs (created when you run validation) ---
+c:\Users\marketing01\OneDrive - AIRFILTER ENGINEERING (M) SDN BHD\Cursor\Dryer Sizing\DryerSizingApp\data\Heatless_Excel_values.csv
+c:\Users\marketing01\OneDrive - AIRFILTER ENGINEERING (M) SDN BHD\Cursor\Dryer Sizing\DryerSizingApp\data\Heatless_Excel_vs_CSharp.csv
+
+--- PUT EXCEL FILES HERE (same folder as the .bat) ---
+c:\Users\marketing01\OneDrive - AIRFILTER ENGINEERING (M) SDN BHD\Cursor\Dryer Sizing\
+
+Expected file names in that folder:
+  sizing software C-HDD-N 1st draft.xls
+  Heatless sizing.xlsx

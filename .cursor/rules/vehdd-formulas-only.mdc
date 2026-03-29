@@ -1,0 +1,15 @@
+---
+description: VEHDD sizing must mirror Excel workbook formulas only — no calibration or comparison hacks
+globs: DryerSizingApp/**/*.cs
+alwaysApply: false
+---
+
+# VEHDD / Excel parity (non‑negotiable)
+
+- The **Excel workbook is the specification**: behaviour must come from the **same logic as the sheet formulas**.
+- **Do not** add calibration, row-specific hacks, fudge factors, or “make the CSV match” tweaks in C#.
+- **Do not** add logic that Excel does not have (e.g. automatic model step‑up) unless it is a **documented Excel formula or UI rule** you are replicating.
+- **Embedded grids / CSV** are allowed **only** as machine‑readable copies of **Excel ranges** used by VLOOKUP/INDEX/etc. — not as arbitrary tuning tables.
+- If the workbook references a cell you have not implemented (e.g. `O16` ← `O47`), implement it from the **formula chain** or leave a **clear TODO** — do not substitute a magic number to pass a comparison.
+
+When changing `SizingEngine`, `ExcelThermalChain`, `ExcelInputSheet`, or `ExcelModelSelection`, re‑read this rule.

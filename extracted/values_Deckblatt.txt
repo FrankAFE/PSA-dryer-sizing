@@ -1,0 +1,26 @@
+C5	      ZANDER
+C8	Auslegung Adsorptionstrockner  02/02
+C10	Vakuumregeneration Serie WVM
+C12	Copyright 2001 by Werner Straus
+C13	Überarbeitete Version Ruff / Tappe
+F14	Januar 2005
+B17	 
+D17	 
+E17	 
+F17	 
+C18	 
+D18	 
+E18	 
+F18	 
+D19	 
+E19	 
+D20	 
+E20	 
+F20	 
+C21	 
+D21	 
+E21	 
+F21	 
+D22	 
+E22	 
+F22	 

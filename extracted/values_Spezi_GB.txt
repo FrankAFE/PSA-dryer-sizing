@@ -1,0 +1,50 @@
+B1	Specification 
+E1	:
+I1	order no
+C2	 
+D2	 
+E2	 
+F2	 
+G2	 
+H2	 
+I2	 
+J2	 
+E3	:
+F3	 
+I3	project no
+C4	Serial no
+E4	:
+E5	:
+C6	Angebots - Nr.  :
+E6	:
+C7	 
+D7	 
+E7	 
+F7	 
+G7	 
+H7	 
+I7	 
+J7	 
+C8	customer
+D8	 
+E8	:
+C9	Country / City
+E9	:
+C10	contact
+E10	:
+C11	order no.
+E11	:
+F11	
+C12	order intake date
+E12	:
+E13	:
+C14	parts in latest
+E14	:
+C15	delivery date ex works
+E15	:
+C16	 
+J16	 
+A17	1
+B17	pcs.
+C17	Dryer
+E17	:

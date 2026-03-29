@@ -1,0 +1,9 @@
+A8	=A6&Angebot!D26&'Angebotstexte D'!D6
+A11	=A10&C14&'Angebotstexte D'!D10
+C13	=input!F58+19
+C14	=ROUND(Dampfwerte!D10-1,1)
+A23	=IF(input!G19=1,'Angebotstexte D'!A22,'Angebotstexte D'!A21)
+A24	=+"   Elektroerhitzer einschließlich Temperaturbegrenzer. Heizleistung inst. "&input!$F$76&" "&input!$G$76
+A25	=+"   Dampfwärmetauscher einschließlich Dampfventil. Heizleistung inst. "&input!H93&" "&input!G93&" bei Dampfdruck "&ROUND(Dampfwerte!D3-1,1)&" bar g"
+F52	=Preise!F212
+F56	=F52+221

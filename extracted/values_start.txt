@@ -1,0 +1,50 @@
+J1	1
+K1	Aouragh Abdelmalik
+L1	technical support
+M1	i.A. 
+N1	10
+B2	Sizing
+I2	 
+J2	2
+K2	Christian Ruff
+L2	internal sales manager
+M2	i.V. 
+N2	15
+J3	3
+K3	Dirk Thiele
+L3	project manager
+M3	i.A. 
+N3	13
+F4	as per data
+J4	4
+K4	Frank Hessbrüggen
+L4	project engineer
+M4	i.A.. 
+N4	14
+F5	desiccant 
+J5	5
+K5	Frank Ortjohann
+L5	head of buisness development
+M5	i.V. 
+N5	15
+F6	velocity
+J6	6
+K6	Guido Klein
+L6	technical support
+M6	i.A. 
+N6	12
+F7	contact time
+F8	Dp dryer
+J10	7
+K10	Marion Peters
+L10	technical support
+M10	i.A. 
+N10	16
+B11	Kunde ( auch bei OEM-Eingabe wählen !)
+J11	8
+K11	Michael Bannwitz
+L11	technical support
+M11	i.A. 
+N11	17
+B12	Angebot erstellt von
+J12	9

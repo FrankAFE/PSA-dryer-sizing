@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon></ApplicationIcon>
+    <RootNamespace>DryerSizingApp</RootNamespace>
+    <AssemblyName>VEHDD-Dryer-Sizing</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="data\D15_by_dewpoint.csv" />
+    <EmbeddedResource Include="data\R2_S22.csv" />
+    <EmbeddedResource Include="data\S63_V82.csv" />
+    <EmbeddedResource Include="data\S86_W105.csv" />
+    <EmbeddedResource Include="data\spec_by_model.csv" />
+    <!-- Formula replication: Z153 / X141 chain -->
+    <EmbeddedResource Include="data\Y141_AA150.csv" />
+    <EmbeddedResource Include="data\X142_AA148.csv" />
+    <EmbeddedResource Include="data\AA162_AB165.csv" />
+    <!-- Thermal chain F71,F72 -> F87,F88 -->
+    <EmbeddedResource Include="data\X21_Y28.csv" />
+    <EmbeddedResource Include="data\R42_S49.csv" />
+    <EmbeddedResource Include="data\U26_V41.csv" />
+    <EmbeddedResource Include="data\S274_AA283.csv" />
+    <EmbeddedResource Include="data\W294_Z303.csv" />
+    <EmbeddedResource Include="data\S2_W22.csv" />
+    <EmbeddedResource Include="data\geometry_by_model.csv" />
+    <EmbeddedResource Include="data\R29_F58.csv" />
+    <EmbeddedResource Include="data\L41_N42.csv" />
+    <EmbeddedResource Include="data\required_contact_time_diagram.csv" />
+    <EmbeddedResource Include="data\Heatless_Excel_values.csv" />
+  </ItemGroup>
+
+  <!-- No Excel / no workbook dependency at runtime -->
+  <Target Name="CopyDataToOutput" AfterTargets="Build">
+    <ItemGroup>
+      <DataFiles Include="data\*.csv" />
+    </ItemGroup>
+    <MakeDir Directories="$(OutputPath)data" />
+    <Copy SourceFiles="@(DataFiles)" DestinationFolder="$(OutputPath)data" />
+    <WriteLinesToFile File="$(OutputPath)build.txt" Lines="$([System.DateTime]::Now.ToString('yyyy-MM-dd HH:mm'))" Overwrite="true" />
+  </Target>
+</Project>

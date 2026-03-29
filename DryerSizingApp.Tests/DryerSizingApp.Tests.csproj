@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <StartupObject>DryerSizingApp.Tests.CsvFill</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DryerSizingApp\DryerSizingApp.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Program.cs" />
+  </ItemGroup>
+  <Target Name="CopyDataFolder" AfterTargets="Build">
+    <ItemGroup>
+      <DataFiles Include="..\DryerSizingApp\data\*.csv" />
+    </ItemGroup>
+    <MakeDir Directories="$(OutputPath)data" />
+    <Copy SourceFiles="@(DataFiles)" DestinationFolder="$(OutputPath)data" />
+  </Target>
+</Project>

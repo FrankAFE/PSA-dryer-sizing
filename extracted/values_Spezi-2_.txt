@@ -1,0 +1,50 @@
+A2	WVM  Spezifikation
+D2	 Auftrag-Nr.
+A4	ABNAHME
+D4	 Projekt-Nr.
+H4	1
+I4	Abnahmefrei
+J4	1
+K4	CE gemäß MRL
+L4	1
+M4	Abnahmefrei
+A5	Trockner:
+B5	DGRL / PED
+H5	20
+I5	DGRL / PED
+J5	20
+K5	DGRL / PED
+L5	12.5
+M5	CE nach DGRL
+A6	Behälter:
+B6	DGRL / PED
+H6	8001
+I6	DGRL / PED
+J6	8001
+K6	DGRL / PED
+H7	10000
+I7	DGRL / PED
+J7	10000
+K7	DGRL / PED
+A8	ALLG. ANGABEN
+H8	 
+J8	 
+L8	 
+A10	Hersteller / OEM *1) : 
+A12	Sprache *2) : 
+A14	TYPENSCHILD  Trockner
+A15	Typ:
+D15	Fluidgruppe (Filter):
+F15	2
+A16	Betriebsüberdruck:
+C16	bar (g)
+D16	Medium:
+F16	Druckluft / Air
+A17	Max. zul. Betriebsüberdruck:
+C17	bar (g)
+D17	min. Betriebstemperatur:
+F17	+ 1°C
+A18	Fabrikations-Nr.:
+D18	max. Betriebstemperatur:
+D19	max. Betriebstemperatur:
+A20	Herstelljahr:

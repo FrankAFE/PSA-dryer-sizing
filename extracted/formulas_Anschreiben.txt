@@ -1,0 +1,12 @@
+F7	=+H4&" "&H19
+F8	=+I4&" "&I19
+G10	=NOW()
+H19	=+H7
+I19	=VLOOKUP(H19,H5:I17,2)
+A20	=+H18&" "&H19
+F24	=+start!C2
+E31	=+input!D8
+F31	=+start!H21
+E32	=+input!D11
+E33	=+input!D10-1
+E34	=+input!D14
